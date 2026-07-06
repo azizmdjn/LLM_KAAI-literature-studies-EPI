@@ -1,0 +1,11 @@
+# Pinned to the exact versions this codebase was developed and tested
+# against, for reproducibility. Tested with Python 3.14.6.
+openai==2.43.0          # >=1.42.0 required: structured-output json_schema
+                        # strict mode (used by the "constrained" strategy)
+langsmith==0.9.1        # optional tracing; strategies.py no-ops cleanly if
+                        # this package is absent or LANGSMITH_TRACING is unset
+datasets==5.0.0         # optional GSM8K download; falls back to the 20
+                        # hardcoded questions in data.py if unavailable
+pandas==2.3.3
+matplotlib==3.11.0
+python-dotenv==1.2.2
